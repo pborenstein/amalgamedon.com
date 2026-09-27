@@ -48,7 +48,7 @@ h1 {
 
 h2 {
   margin-bottom: .25em;
-  text-align: center;
+  text-align: left;
   margin-top: 2em;
 }
 
@@ -67,7 +67,7 @@ h4 {
   font-weight: 600;
   margin-bottom: 0;
   margin-top: 3em;
-  text-align: center;
+  text-align: left;
   letter-spacing: -.04em;
 }
 
@@ -102,11 +102,11 @@ h4::before, h4::after {
 
 blockquote {
   font-style: italic;
-  margin-block-start: .25em;
+  margin-block-start: 2em;
   margin-block-end: 1em;
   margin-inline-start: 1em;
   margin-inline-end: 1em;
-  padding-inline-start: 1em;
+  padding-inline-start: .5em;
   border-left: 1px solid #555;
 }
 
